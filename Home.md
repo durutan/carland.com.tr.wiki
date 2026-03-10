@@ -1,5 +1,5 @@
 # Carland Başakşehir Oto Ekspertiz
-Sitesini daha iyi hale getirmek için uğraştığımız firma. [Carland Başakşehir Oto Ekspertiz](https://carland.com.tr/ekspertiz/), İkitelli'deki en iyi oto tamir atölyesidir. Yirmi yılı aşkın bir süredir faaliyet gösteriyorlar ve kaliteli işçilik, güler yüzlü hizmet ve uygun fiyatlar konusunda büyük bir üne sahipler.
+Sitesini daha iyi hale getirmek için uğraştığımız firma. Carland Başakşehir Oto Ekspertiz, İkitelli'deki en iyi oto tamir atölyesidir. Yirmi yılı aşkın bir süredir faaliyet gösteriyorlar ve kaliteli işçilik, güler yüzlü hizmet ve uygun fiyatlar konusunda büyük bir üne sahipler.
 
 Yağ değişiminden şanzıman değişimine ve aradaki her şeye kadar geniş bir hizmet yelpazesi sunuyorlar. Ayrıca lastik rotasyonları, fren muayenesi ve değişimi, hizalama kontrolleri, yağ değişimleri, motor ayarlamaları ve daha fazlasını içeren eksiksiz araç bakım paketleri de gerçekleştiriyorlar.
 
@@ -7,4 +7,4 @@ Yağ değişiminden şanzıman değişimine ve aradaki her şeye kadar geniş bi
 
 İşimizle ve ekibimizle gurur duyuyoruz, bu nedenle sizi bizi ziyaret etmeye davet ediyoruz: [adresini ziyaret etmeye ve bizimle şahsen tanışmaya davet ediyoruz! Amacımız, her müşterimizin mağazamızdan deneyimlerinden memnun olarak ve araçlarının mükemmel çalışır durumda olduğundan emin olarak ayrılmasını sağlamaktır. Yüksek eğitimli teknisyenlerden oluşan bir ekibimiz var ve yağ değişiminden motor revizyonuna kadar her konuda uzmanız. Ayrıca düzenli bakım kontrolleri yapıyoruz ve aracınızın uzun yıllar boyunca sorunsuz çalışmasını nasıl sağlayacağınız konusunda size tavsiyelerde bulunacağız.
 
-Dükkanımız Başakşehir'in merkezine yakın olan İkitelli'de yer almaktadır. Pazar hariç her gün sabah 9:00'dan akşam 5:00'e kadar açığız. Nakit ve kart kabul ediyoruz ve ihtiyacınız olan her hizmet için ücretsiz fiyat teklifi sunuyoruz. Bugün bize ulaşın!
+Dükkanımız Başakşehir'in merkezine yakın olan İkitelli'de yer almaktadır. Pazar hariç her gün sabah 9:00'dan akşam 5:00'e kadar açığız. Nakit ve kart kabul ediyoruz ve ihtiyacınız olan her hizmet için ücretsiz fiyat teklifi sunuyoruz. Bugün bize ulaşın! [https://speakerdeck.com/bilgegorkem](https://speakerdeck.com/bilgegorkem) içerik üretmeye yeni başladığım bir mecra zamanla daha iyi olmaya çalışırım
